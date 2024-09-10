@@ -1,0 +1,1 @@
+Everything that you need to get started using this boilerplate already on the [Readme](https://github.com/dekzitfz/generator-code-base-android/tree/dev#how-to-use) of this repository!
