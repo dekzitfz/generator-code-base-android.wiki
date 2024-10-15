@@ -1,5 +1,68 @@
 In this boilerplate project, you'll find some directory in `app/src/main/java/<YOUR_PACKAGE_NAME>`:
 
+```md
+├── App.kt
+├── base
+│   ├── AppViewModelFactory.kt
+│   ├── BaseActivity.kt
+│   ├── BaseFragment.kt
+│   └── BaseViewModel.kt
+├── data
+│   ├── AppDatabase.kt
+│   ├── DataManager.kt
+│   ├── PreferencesHelper.kt
+│   └── local
+│       └── pokemon
+│           ├── LocalPokemon.kt
+│           └── LocalPokemonDao.kt
+├── di
+│   ├── component
+│   │   └── AppComponent.kt
+│   ├── modules
+│   │   ├── AppModule.kt
+│   │   ├── BuildersModule.kt
+│   │   ├── FragmentBuildersModule.kt
+│   │   ├── NetworkModule.kt
+│   │   └── ViewModelModule.kt
+│   └── scopes
+│       ├── ActivityContext.kt
+│       ├── ApplicationContext.kt
+│       └── ViewModelKey.kt
+├── feature
+│   ├── detailpokemon
+│   │   ├── DetailPokemonActivity.kt
+│   │   ├── DetailPokemonViewModel.kt
+│   │   ├── TabAdapter.kt
+│   │   ├── TypeAdapter.kt
+│   │   ├── basestat
+│   │   │   ├── BaseStatAdapter.kt
+│   │   │   ├── BaseStatFragment.kt
+│   │   │   └── BaseStatViewModel.kt
+│   │   └── moves
+│   │       ├── MovesAdapter.kt
+│   │       ├── MovesFragment.kt
+│   │       └── MovesViewModel.kt
+│   └── listpokemon
+│       ├── ListPokemonActivity.kt
+│       ├── ListPokemonAdapter.kt
+│       ├── ListPokemonDataSource.kt
+│       ├── ListPokemonRemoteMediator.kt
+│       └── ListPokemonViewModel.kt
+├── model
+│   └── api
+│       ├── detailpokemon
+│       │   └── DetailPokemonResponse.kt
+│       └── pokemon
+│           ├── Pokemon.kt
+│           └── PokemonResponse.kt
+├── network
+│   └── ApiService.kt
+└── util
+    ├── CommonUtil.kt
+    └── NetworkState.kt
+```
+
+
 ### base
 
 Contains classes that used for abstraction used to provide a common interface and implementation for its subclasses. Which is for our case will be used to be implemented on our activities, fragments, and viewmodels.
