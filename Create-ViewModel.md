@@ -6,3 +6,17 @@ class AuthenticationViewModel
     //your business logic here
 }
 ```
+
+Inject into dependency injection modules in `ViewModelModule.kt` file
+
+```kotlin
+@Module
+abstract class ViewModelModule{
+
+    @Binds
+    @IntoMap
+    @ViewModelKey(AuthenticationViewModel::class)
+    abstract fun bindAuthenticationViewModel(authViewModel: AuthenticationViewModel): ViewModel
+
+}
+```
